@@ -15,6 +15,10 @@ Responsive full-screen layout
 
 Lightweight and pure vanilla JavaScript — no libraries
 
+Live demo
+
+https://tanushree-rd.github.io/particle-playground/
+
 What I Learned
 
 Working with the Canvas API for custom graphics
